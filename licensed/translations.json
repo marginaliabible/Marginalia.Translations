@@ -1,215 +1,215 @@
 {
-  "modifiedOn": "2026-10-22T21:31:01.123Z",
+  "modifiedOn": "2026-10-22T21:32:24.434Z",
   "translations": [
     {
       "id": "aleppo",
       "label": "Aleppo Codex",
       "language": "hbo",
-      "address": "GitBible/aleppo.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/aleppo.json"
     },
     {
       "id": "almeida",
       "label": "Almeida Atualizada",
       "language": "pt",
-      "address": "GitBible/almeida.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/almeida.json"
     },
     {
       "id": "basque",
       "label": "Basque Navarro-Labourdin NT",
       "language": "eu",
-      "address": "GitBible/basque.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/basque.json"
     },
     {
       "id": "chamorro",
       "label": "Chamorro (Psalms, Gospels, Acts)",
       "language": "ch",
-      "address": "GitBible/chamorro.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/chamorro.json"
     },
     {
       "id": "cus",
       "label": "Chinese Union Version (Simplified)",
       "language": "zh-Hans",
-      "address": "GitBible/cus.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/cus.json"
     },
     {
       "id": "coptic",
       "label": "Coptic New Testament",
       "language": "cop",
-      "address": "GitBible/coptic.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/coptic.json"
     },
     {
       "id": "croatia",
       "label": "Croatian Bible",
       "language": "hr",
-      "address": "GitBible/croatia.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/croatia.json"
     },
     {
       "id": "danish1819",
       "label": "Danish New Testament from 1819 with original orthography",
       "language": "da",
-      "address": "GitBible/danish1819.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/danish1819.json"
     },
     {
       "id": "danish",
       "label": "Danish OT1931 + NT1907 with original orthography",
       "language": "da",
-      "address": "GitBible/danish.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/danish.json"
     },
     {
       "id": "statenvertaling",
       "label": "Dutch Statenvertaling",
       "language": "nl",
-      "address": "GitBible/statenvertaling.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/statenvertaling.json"
     },
     {
       "id": "easternarmenian",
       "label": "Eastern Armenian (Genesis, Exodus, Gospels)",
       "language": "hy",
-      "address": "GitBible/easternarmenian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/easternarmenian.json"
     },
     {
       "id": "calo",
       "label": "El Evangelio segun S. Lucas, traducido al Romaní, ó dialecto de los Gitanos de España",
       "language": "rmq",
-      "address": "GitBible/calo.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/calo.json"
     },
     {
       "id": "finnish1776",
       "label": "Finnish Bible (1776)",
       "language": "fi",
-      "address": "GitBible/finnish1776.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/finnish1776.json"
     },
     {
       "id": "giovanni",
       "label": "Giovanni Diodati Bible (1649)",
       "language": "it",
-      "address": "GitBible/giovanni.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/giovanni.json"
     },
     {
       "id": "japraguet",
       "label": "Japanese Raguet-yaku ラゲ訳「我主イエズスキリストの新約聖書」(1910年版)",
       "language": "ja",
-      "address": "GitBible/japraguet.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/japraguet.json"
     },
     {
       "id": "latvian",
       "label": "Latvian New Testament",
       "language": "lv",
-      "address": "GitBible/latvian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/latvian.json"
     },
     {
       "id": "ls1910",
       "label": "Louis Segond (1910)",
       "language": "fr",
-      "address": "GitBible/ls1910.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/ls1910.json"
     },
     {
       "id": "luther1545",
       "label": "Luther (1545)",
       "language": "de",
-      "address": "GitBible/luther1545.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/luther1545.json"
     },
     {
       "id": "ndebele",
       "label": "Ndebele Bible",
       "language": "nd",
-      "address": "GitBible/ndebele.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/ndebele.json"
     },
     {
       "id": "textusreceptus",
       "label": "NT Textus Receptus (1550 1894)",
       "language": "grc",
-      "address": "GitBible/textusreceptus.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/textusreceptus.json"
     },
     {
       "id": "tischendorf",
       "label": "NT Tischendorf 8th Ed",
       "language": "grc",
-      "address": "GitBible/tischendorf.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/tischendorf.json"
     },
     {
       "id": "westcotthort",
       "label": "NT Westcott Hort UBS4 variants",
       "language": "grc",
-      "address": "GitBible/westcotthort.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/westcotthort.json"
     },
     {
       "id": "potawatomi",
       "label": "Potawatomi (Matthew Acts) (Lykins 1844)",
       "language": "pot",
-      "address": "GitBible/potawatomi.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/potawatomi.json"
     },
     {
       "id": "pyharaamattu1933",
       "label": "Pyha Raamattu (1933 1938)",
       "language": "fi",
-      "address": "GitBible/pyharaamattu1933.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/pyharaamattu1933.json"
     },
     {
       "id": "riveduta",
       "label": "Riveduta Bible (1927)",
       "language": "it",
-      "address": "GitBible/riveduta.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/riveduta.json"
     },
     {
       "id": "sahidic",
       "label": "Sahidic Coptic NT",
       "language": "cop",
-      "address": "GitBible/sahidic.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/sahidic.json"
     },
     {
       "id": "gaelic",
       "label": "Scots Gaelic (Gospel of Mark)",
       "language": "gd",
-      "address": "GitBible/gaelic.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/gaelic.json"
     },
     {
       "id": "shona",
       "label": "Shona Bible",
       "language": "sn",
-      "address": "GitBible/shona.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/shona.json"
     },
     {
       "id": "arabicsv",
       "label": "Smith and Van Dyck Arabic Bible (1865)",
       "language": "ar",
-      "address": "GitBible/arabicsv.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/arabicsv.json"
     },
     {
       "id": "swahili",
       "label": "Swahili Bible",
       "language": "sw",
-      "address": "GitBible/swahili.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/swahili.json"
     },
     {
       "id": "swedish",
       "label": "Swedish Bible (1917)",
       "language": "sv",
-      "address": "GitBible/swedish.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/swedish.json"
     },
     {
       "id": "ukranian",
       "label": "Ukrainian NT (P. Kulish 1871)",
       "language": "uk",
-      "address": "GitBible/ukranian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/ukranian.json"
     },
     {
       "id": "westernarmenian",
       "label": "Western Armenian NT",
       "language": "hy",
-      "address": "GitBible/westernarmenian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/westernarmenian.json"
     },
     {
       "id": "weymouth",
       "label": "Weymouth NT",
       "language": "en",
-      "address": "GitBible/weymouth.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/weymouth.json"
     },
     {
       "id": "web",
       "label": "World English Bible",
       "language": "en",
-      "address": "GitBible/web.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/licensed/GitBible/web.json"
     }
   ]
 }

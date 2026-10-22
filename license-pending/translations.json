@@ -1,131 +1,131 @@
 {
-  "modifiedOn": "2026-10-22T21:31:01.787Z",
+  "modifiedOn": "2026-10-22T21:32:25.096Z",
   "translations": [
     {
       "id": "pohnpeian",
       "label": "Bible in Pohnpeian language",
       "language": "pon",
-      "address": "GitBible/pohnpeian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/pohnpeian.json"
     },
     {
       "id": "breton",
       "label": "Breton New Testament (Koad 21)",
       "language": "br",
-      "address": "GitBible/breton.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/breton.json"
     },
     {
       "id": "cornilescu",
       "label": "Cornilescu",
       "language": "ro",
-      "address": "GitBible/cornilescu.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/cornilescu.json"
     },
     {
       "id": "cep",
       "label": "Czech CEP",
       "language": "cs",
-      "address": "GitBible/cep.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/cep.json"
     },
     {
       "id": "dari",
       "label": "Dari Translation",
       "language": "prs",
-      "address": "GitBible/dari.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/dari.json"
     },
     {
       "id": "estonian",
       "label": "Estonian Bible",
       "language": "et",
-      "address": "GitBible/estonian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/estonian.json"
     },
     {
       "id": "koreankjv",
       "label": "Hangul King James Version",
       "language": "ko",
-      "address": "GitBible/koreankjv.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/koreankjv.json"
     },
     {
       "id": "turkish",
       "label": "Kutsal Kitap (New Turkish Bible)",
       "language": "tr",
-      "address": "GitBible/turkish.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/turkish.json"
     },
     {
       "id": "lithuanian",
       "label": "Lithuanian Bible",
       "language": "lt",
-      "address": "GitBible/lithuanian.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/lithuanian.json"
     },
     {
       "id": "monkjv",
       "label": "Mongolian King James Version",
       "language": "mn",
-      "address": "GitBible/monkjv.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/monkjv.json"
     },
     {
       "id": "cns",
       "label": "NCV Simplified",
       "language": "zh-Hans",
-      "address": "GitBible/cns.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/cns.json"
     },
     {
       "id": "cnt",
       "label": "NCV Traditional",
       "language": "zh-Hant",
-      "address": "GitBible/cnt.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/cnt.json"
     },
     {
       "id": "lxx",
       "label": "OT LXX Accented",
       "language": "grc",
-      "address": "GitBible/lxx.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/lxx.json"
     },
     {
       "id": "aov",
       "label": "Ou Vertaling",
       "language": "af",
-      "address": "GitBible/aov.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/aov.json"
     },
     {
       "id": "pyharaamattu1992",
       "label": "Pyha Raamattu (1992)",
       "language": "fi",
-      "address": "GitBible/pyharaamattu1992.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/pyharaamattu1992.json"
     },
     {
       "id": "schlachter",
       "label": "Schlachter (1951)",
       "language": "de",
-      "address": "GitBible/schlachter.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/schlachter.json"
     },
     {
       "id": "thai",
       "label": "Thai King James Version",
       "language": "th",
-      "address": "GitBible/thai.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/thai.json"
     },
     {
       "id": "turhadi",
       "label": "Turkish Easy-to-Read Translation (HADI)",
       "language": "tr",
-      "address": "GitBible/turhadi.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/turhadi.json"
     },
     {
       "id": "uma",
       "label": "Uma NT",
       "language": "ppk",
-      "address": "GitBible/uma.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/uma.json"
     },
     {
       "id": "zhuromsky",
       "label": "Victor Zhuromsky NT",
       "language": "ru",
-      "address": "GitBible/zhuromsky.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/zhuromsky.json"
     },
     {
       "id": "burcbcm",
       "label": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
       "language": "my",
-      "address": "GitBible/burcbcm.json"
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/burcbcm.json"
     }
   ]
 }
