@@ -1,0 +1,47 @@
+{
+  "_comment": "Researched effective licenses for getBible modules whose distribution_license is misleading. Bucket is licensed | license-pending.",
+  "overrides": {
+    "ls1910": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Louis Segond 1910 text is public domain. getBible/CrossWire metadata describes a Strong's-tagged SWORD module, but the v2 JSON is plain scripture with no Strong's markup.",
+      "source": "https://crosswire.org/pipermail/sword-devel/2024-November/050242.html"
+    },
+    "valera": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Reina-Valera 1909 text is public domain (module about text: 'El texto de la Reina-Valera 1909 es de dominio público'). Strong's tags are not present in the v2 JSON.",
+      "source": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=SpaRV1909"
+    },
+    "arabicsv": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Smith–Van Dyck 1865 Arabic Bible is public domain (eBible, Brill, Internet Archive). CrossWire's SWORD-format-only restriction applies to their packaged module, not the underlying 1865 text delivered here.",
+      "source": "https://ebible.org/arb-vd/copyright.htm"
+    },
+    "coptic": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Blank getBible license; eBible lists this Deir Anba Bishoi Coptic NT as public domain.",
+      "source": "https://ebible.org/copcnt/copyright.htm"
+    },
+    "modernhebrew": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Blank getBible license; eBible attributes this Modern Hebrew Bible to Franz Delitzsch (1813–1890) and marks it public domain.",
+      "source": "https://ebible.org/find/details.php?id=hebmod"
+    },
+    "latvian": {
+      "bucket": "licensed",
+      "effectiveLicense": "Public Domain",
+      "hasStrongs": false,
+      "reason": "Blank getBible license; this NT matches the Glück Latvian line. CrossWire LvGluck8 and independent catalogs list Glück as public domain.",
+      "source": "https://ftp.crosswire.org/ftpmirror/pub/sword/raw/mods.d/lvgluck8.conf"
+    }
+  }
+}

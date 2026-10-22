@@ -1,0 +1,3116 @@
+{
+  "generatedOn": "2026-10-22T21:24:51.522Z",
+  "candidates": [
+    {
+      "id": "akjv",
+      "translation": "American King James Version",
+      "lang": "en",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": {
+        "id": "AKJV",
+        "where": "catalog",
+        "label": "American King James Version"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "alb",
+      "translation": "Albanian Bible",
+      "lang": "sq",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Alb",
+        "where": "catalog",
+        "label": "Albanian Bible"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "aleppo",
+      "translation": "Aleppo Codex",
+      "lang": "hbo",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Aleppo Codex",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "almeida",
+      "translation": "Almeida Atualizada",
+      "lang": "pt",
+      "distribution_license": "GPL",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Almeida Atualizada",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: GPL",
+        "effectiveLicense": "GPL",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "aov",
+      "translation": "Ou Vertaling",
+      "lang": "af",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Ou Vertaling",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "arabicsv",
+      "translation": "Smith and Van Dyke",
+      "lang": "ar",
+      "distribution_license": "Copyrighted; Permission granted to distribute non-commercially in SWORD format",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Smith and Van Dyke",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Smith–Van Dyck 1865 Arabic Bible is public domain (eBible, Brill, Internet Archive). CrossWire's SWORD-format-only restriction applies to their packaged module, not the underlying 1865 text delivered here.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "asv",
+      "translation": "American Standard Version",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "ASV",
+        "where": "catalog",
+        "label": "American Standard Version (1901)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "basicenglish",
+      "translation": "Basic English Bible",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "BBE",
+          "label": "1949/1964 Bible in Basic English",
+          "language": "en",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Basic English Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "BBE",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "basque",
+      "translation": "(Navarro Labourdin) NT",
+      "lang": "eu",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "(Navarro Labourdin) NT",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "bibelselskap",
+      "translation": "Det Norsk Bibelselskap (1930)",
+      "lang": "nb",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Norsk",
+          "label": "Bibelen på Norsk (1930)",
+          "language": "nb",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Det Norsk Bibelselskap (1930)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "Norsk",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "bkr",
+      "translation": "Czech BKR",
+      "lang": "cs",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "CzeBKR",
+          "label": "Czech Bible Kralicka",
+          "language": "cs",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Czech BKR",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "CzeBKR",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "breton",
+      "translation": "Gospels",
+      "lang": "br",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Breton New Testament (Koad 21)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "burcbcm",
+      "translation": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "lang": "my",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "calo",
+      "translation": "El Evangelio segun S. Lucas, traducido al Romaní, ó dialecto de los Gitanos de España",
+      "lang": "rmq",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "El Evangelio segun S. Lucas, traducido al Romaní, ó dialecto de los Gitanos de España",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "canisius",
+      "translation": "Petrus Canisius Translation",
+      "lang": "nl",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "NlCanisius1939",
+          "label": "Petrus Canisius Translation",
+          "language": "nl",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Petrus Canisius Translation",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "NlCanisius1939",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "cep",
+      "translation": "Czech CEP",
+      "lang": "cs",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Czech CEP",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "chamorro",
+      "translation": "(Psalms Gospels Acts)",
+      "lang": "ch",
+      "distribution_license": "Copyrighted; Freely distributable",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "(Psalms Gospels Acts)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Copyrighted; Freely distributable",
+        "effectiveLicense": "Copyrighted; Freely distributable",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "che1860",
+      "translation": "Cherokee New Testament (1860) with Sequoyah transliterated forms",
+      "lang": "chr",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Che1860",
+        "where": "catalog",
+        "label": "Cherokee New Testament (1860) with Sequoyah transliterated forms"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "chiunl",
+      "translation": "聖經 (文理和合)",
+      "lang": "zh",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "ChiUnL",
+        "where": "catalog",
+        "label": "聖經 (文理和合)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "cns",
+      "translation": "NCV Simplified",
+      "lang": "zh-Hans",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "NCV Simplified",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "cnt",
+      "translation": "NCV Traditional",
+      "lang": "zh-Hant",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "NCV Traditional",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "codex",
+      "translation": "OT Westminster Leningrad Codex",
+      "lang": "hbo",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "WLC",
+          "label": "Westminster Leningrad Codex",
+          "language": "hbo",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "OT Westminster Leningrad Codex",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "WLC",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "coptic",
+      "translation": "New Testament",
+      "lang": "cop",
+      "distribution_license": "",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Che1860",
+          "label": "Cherokee New Testament (1860) with Sequoyah transliterated forms",
+          "language": "chr",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Anderson",
+          "label": "Henry Tompkins Anderson’s 1864 New Testament",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "StatResGNT",
+          "label": "Statistical Restoration Greek New Testament",
+          "language": "grc",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Byz",
+          "label": "The New Testament in the Original Greek: Byzantine Textform 2013",
+          "language": "grc",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Haweis",
+          "label": "Thomas Haweis 1795 New Testament",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "The Coptic New Testament",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Blank getBible license; eBible lists this Deir Anba Bishoi Coptic NT as public domain.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "cornilescu",
+      "translation": "Cornilescu",
+      "lang": "ro",
+      "distribution_license": "Copyrighted. Distribution permitted to CrossWire Bible Society",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Cornilescu",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted. Distribution permitted to CrossWire Bible Society",
+        "effectiveLicense": "Copyrighted. Distribution permitted to CrossWire Bible Society",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "croatia",
+      "translation": "Croatian",
+      "lang": "hr",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Croatian",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "csielizabeth",
+      "translation": "1757 Church Slavonic Elizabeth Bible",
+      "lang": "cu",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "CSlElizabeth",
+          "label": "1757 Church Slavonic Elizabeth Bible",
+          "language": "cu",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "1757 Church Slavonic Elizabeth Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "CSlElizabeth",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "cus",
+      "translation": "Union Simplified",
+      "lang": "zh-Hans",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Union Simplified",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "cut",
+      "translation": "Union Traditional",
+      "lang": "zh-Hant",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Union Traditional",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "ChiUn",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "danish",
+      "translation": "Danish",
+      "lang": "da",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "DaOT1871NT1907",
+          "label": "Danish OT1871 + NT1907 with original orthography",
+          "language": "da",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Danish OT1931 + NT1907 with original orthography",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "danish1819",
+      "translation": "Danish New Testament from 1819 with original orthography",
+      "lang": "da",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Danish New Testament from 1819 with original orthography",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "danish1871",
+      "translation": "Danish OT1871 + NT1907 with original orthography",
+      "lang": "da",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "DaOT1871NT1907",
+          "label": "Danish OT1871 + NT1907 with original orthography",
+          "language": "da",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Danish OT1871 + NT1907 with original orthography",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "DaOT1871NT1907",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "darby",
+      "translation": "Darby",
+      "lang": "fr",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Darby",
+        "where": "catalog",
+        "label": "Darby Bible (1889)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "dari",
+      "translation": "Dari Translation",
+      "lang": "prs",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Dari Translation",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "douayrheims",
+      "translation": "Douay Rheims",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "DRC",
+          "label": "Douay-Rheims Bible, Challoner Revision",
+          "language": "en",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Douay Rheims",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "DRC",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "easternarmenian",
+      "translation": "Eastern (Genesis Exodus Gospels)",
+      "lang": "hy",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "ArmEastern",
+          "label": "Eastern Armenian Bible",
+          "language": "hy",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Eastern (Genesis Exodus Gospels)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "elberfelder",
+      "translation": "Elberfelder (1871)",
+      "lang": "de",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "GerElb1871",
+          "label": "German Elberfelder (1871) (sogenannt)",
+          "language": "de",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "GerElb1905",
+          "label": "German Darby Unrevidierte Elberfelder (1905)",
+          "language": "de",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Elberfelder (1871)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "GerElb1871",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "elberfelder1905",
+      "translation": "Elberfelder (1905)",
+      "lang": "de",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "GerElb1905",
+          "label": "German Darby Unrevidierte Elberfelder (1905)",
+          "language": "de",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "GerElb1871",
+          "label": "German Elberfelder (1871) (sogenannt)",
+          "language": "de",
+          "where": "catalog",
+          "score": 0.9
+        },
+        {
+          "id": "Darby",
+          "label": "Darby Bible (1889)",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "Elberfelder (1905)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "GerElb1905",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "esperanto",
+      "translation": "Esperanto",
+      "lang": "eo",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Esperanto",
+        "where": "catalog",
+        "label": "Esperanto Londona Biblio"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "estonian",
+      "translation": "Estonian",
+      "lang": "et",
+      "distribution_license": "",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Est",
+          "label": "Estonian Bible",
+          "language": "et",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Estonian Bible",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "blank distribution_license",
+        "effectiveLicense": "",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "finnish1776",
+      "translation": "Finnish Bible (1776)",
+      "lang": "fi",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "FinBiblia",
+          "label": "Finnish Biblia (1776)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "FinPR",
+          "label": "Finnish Pyhä Raamattu (1933/1938)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Finnish Bible (1776)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "gaelic",
+      "translation": "Scots Gaelic (Gospel of Mark)",
+      "lang": "gd",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Scots Gaelic (Gospel of Mark)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "giovanni",
+      "translation": "Giovanni Diodati Bible (1649)",
+      "lang": "it",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Giovanni Diodati Bible (1649)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "gothic",
+      "translation": "Gothic (Nehemiah NT Portions)",
+      "lang": "got",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Wulfila",
+          "label": "Bishop Wulfila Gothic Bible",
+          "language": "got",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Gothic (Nehemiah NT Portions)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "Wulfila",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "japbungo",
+      "translation": "明治元訳「舊約聖書」(1953年版) 大正改訳「新約聖書",
+      "lang": "ja",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "JapBungo",
+        "where": "catalog",
+        "label": "明治元訳「舊約聖書」(1953年版) 大正改訳「新約聖書"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "japdenmo",
+      "translation": "Japanese Denmo 電網聖書",
+      "lang": "ja",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "JapDenmo",
+        "where": "catalog",
+        "label": "Japanese Denmo 電網聖書"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "japkougo",
+      "translation": "Japanese Kougo-yaku 口語訳「聖書」(1954/1955年版)",
+      "lang": "ja",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "JapKougo",
+        "where": "catalog",
+        "label": "Japanese Kougo-yaku 口語訳「聖書」(1954/1955年版)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "japraguet",
+      "translation": "Japanese Raguet-yaku ラゲ訳「我主イエズスキリストの新約聖書」(1910年版)",
+      "lang": "ja",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Japanese Raguet-yaku ラゲ訳「我主イエズスキリストの新約聖書」(1910年版)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "judson",
+      "translation": "Judson (1835)",
+      "lang": "my",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "BurJudson",
+          "label": "1835 Judson Burmese Bible",
+          "language": "my",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Judson (1835)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "BurJudson",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "karoli",
+      "translation": "Hungarian Karoli",
+      "lang": "hu",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "HunKar",
+          "label": "Revideált Károli Biblia 1908",
+          "language": "hu",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Hungarian Karoli",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "HunKar",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "kjv",
+      "translation": "King James Version",
+      "lang": "en",
+      "distribution_license": "GPL",
+      "idHit": {
+        "id": "KJV",
+        "where": "catalog",
+        "label": "King James Version (1769) with Strongs Numbers and Morphology and CatchWords"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "kjva",
+      "translation": "King James Version (1769) with Strongs Numbers and Morphology and CatchWords, including Apocrypha (without glosses)",
+      "lang": "en",
+      "distribution_license": "GPL",
+      "idHit": {
+        "id": "KJVA",
+        "where": "blocklist",
+        "label": "King James Version (1769), including Apocrypha"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "klv",
+      "translation": "Klingon Language Version of the World English Bible",
+      "lang": "tlh",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "KLV",
+        "where": "catalog",
+        "label": "Klingon Language Version of the World English Bible"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "korean",
+      "translation": "Korean",
+      "lang": "ko",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Korean",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "KorRV",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "koreankjv",
+      "translation": "Hangul King James Version",
+      "lang": "ko",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "KorHKJV",
+          "label": "Hangul King James Version",
+          "language": "ko",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Hangul King James Version",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution",
+        "effectiveLicense": "Copyrighted; Free non-commercial distribution",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "latvian",
+      "translation": "New Testament",
+      "lang": "lv",
+      "distribution_license": "",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Che1860",
+          "label": "Cherokee New Testament (1860) with Sequoyah transliterated forms",
+          "language": "chr",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Anderson",
+          "label": "Henry Tompkins Anderson’s 1864 New Testament",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "StatResGNT",
+          "label": "Statistical Restoration Greek New Testament",
+          "language": "grc",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Byz",
+          "label": "The New Testament in the Original Greek: Byzantine Textform 2013",
+          "language": "grc",
+          "where": "catalog",
+          "score": 0.85
+        },
+        {
+          "id": "Haweis",
+          "label": "Thomas Haweis 1795 New Testament",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "Latvian New Testament",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Blank getBible license; this NT matches the Glück Latvian line. CrossWire LvGluck8 and independent catalogs list Glück as public domain.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "lithuanian",
+      "translation": "Lithuanian",
+      "lang": "lt",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Lithuanian Bible",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "livre",
+      "translation": "Bíblia Livre",
+      "lang": "pt",
+      "distribution_license": "Creative Commons Attribution 3.0 Brazil",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "PorBLivre",
+          "label": "Bíblia Livre",
+          "language": "pt",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "PorBLivreTR",
+          "label": "Bíblia Livre - Textus Receptus",
+          "language": "pt",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Bíblia Livre",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Creative Commons Attribution 3.0 Brazil",
+        "effectiveLicense": "Creative Commons Attribution 3.0 Brazil",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "PorBLivre",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "livretr",
+      "translation": "Bíblia Livre - Textus Receptus",
+      "lang": "pt",
+      "distribution_license": "Creative Commons Attribution 3.0 Brazil",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "PorBLivreTR",
+          "label": "Bíblia Livre - Textus Receptus",
+          "language": "pt",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "PorBLivre",
+          "label": "Bíblia Livre",
+          "language": "pt",
+          "where": "catalog",
+          "score": 0.9
+        },
+        {
+          "id": "TR",
+          "label": "Textus Receptus (1550/1894)",
+          "language": "grc",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "Bíblia Livre - Textus Receptus",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Creative Commons Attribution 3.0 Brazil",
+        "effectiveLicense": "Creative Commons Attribution 3.0 Brazil",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "PorBLivreTR",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "ls1910",
+      "translation": "Louis Segond (1910)",
+      "lang": "fr",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Louis Segond (1910)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Louis Segond 1910 text is public domain. getBible/CrossWire metadata describes a Strong's-tagged SWORD module, but the v2 JSON is plain scripture with no Strong's markup.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "luther1545",
+      "translation": "Luther (1545)",
+      "lang": "de",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "GerBoLut",
+          "label": "Deutsch Bolsingerߴs Luther 1545 Bibel (moderne Rechtschreibung)",
+          "language": "de",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Luther (1545)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "lxx",
+      "translation": "OT LXX Accented",
+      "lang": "grc",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "OT LXX Accented",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": true,
+        "sampleHits": [
+          {
+            "kind": "osis",
+            "ref": "1 Kings 12:24",
+            "excerpt": "τάδε λέγει κύριος οὐκ ἀναβήσεσθε οὐδὲ πολεμήσετε μετὰ τῶν ἀδελφῶν ὑμῶν υἱῶν Ισραηλ ἀναστρεφέτω ἕκαστος εἰς τὸν οἶκον ἑαυτοῦ ὅτι παρ’ ἐμοῦ γέγονεν τὸ ῥῆμα τοῦτο "
+          }
+        ]
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution",
+        "effectiveLicense": "Copyrighted; Free non-commercial distribution",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "mal1910",
+      "translation": "Sathyavedapusthakam (Malayalam Bible) published in 1910",
+      "lang": "mlf",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Mal1910",
+        "where": "catalog",
+        "label": "Sathyavedapusthakam (Malayalam Bible)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "manxgaelic",
+      "translation": "Manx Gaelic (Esther Jonah 4 Gospels)",
+      "lang": "gv",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "ManxGaelic",
+        "where": "catalog",
+        "label": "Manx Gaelic Scripture Portions"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "maori",
+      "translation": "Maori",
+      "lang": "mi",
+      "distribution_license": "",
+      "idHit": {
+        "id": "Maori",
+        "where": "catalog",
+        "label": "Maori Bible"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "martin",
+      "translation": "Martin (1744)",
+      "lang": "fr",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "FreBDM1744",
+          "label": "Bible David Martin (1744)",
+          "language": "fr",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Martin (1744)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "FreBDM1744",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "mg1865",
+      "translation": "Baiboly Malagasy (1865)",
+      "lang": "mg",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Mg1865",
+        "where": "catalog",
+        "label": "Baiboly Malagasy (1865)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "moderngreek",
+      "translation": "Greek Modern",
+      "lang": "el",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "GreVamvas",
+          "label": "Neophytos Vamvas's translation of the Holy Bible into modern Greek (1850)",
+          "language": "el",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Greek Modern",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "GreVamvas",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "modernhebrew",
+      "translation": "Hebrew Modern",
+      "lang": "he",
+      "distribution_license": "",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "HebModern",
+          "label": "Modern Hebrew Bible",
+          "language": "he",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Hebrew Modern",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Blank getBible license; eBible attributes this Modern Hebrew Bible to Franz Delitzsch (1813–1890) and marks it public domain.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "HebModern",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "monkjv",
+      "translation": "Mongolian King James Version",
+      "lang": "mn",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Mongolian King James Version",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "ndebele",
+      "translation": "Ndebele Bible",
+      "lang": "nd",
+      "distribution_license": "GFDL",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Ndebele Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: GFDL",
+        "effectiveLicense": "GFDL",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "norsmb",
+      "translation": "Studentmållagsbibelen frå 1921",
+      "lang": "nn",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "NorSMB",
+        "where": "catalog",
+        "label": "Studentmållagsbibelen frå 1921"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "peshitta",
+      "translation": "Peshitta NT",
+      "lang": "syr",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Peshitta",
+        "where": "catalog",
+        "label": "Syriac Peshitta"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "pohnold",
+      "translation": "Old Public Domain Pohnpeian Bible",
+      "lang": "pon",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "PohnOld",
+        "where": "catalog",
+        "label": "Old Public Domain Pohnpeian Bible"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "pohnpeian",
+      "translation": "Bible in Pohnpeian language",
+      "lang": "pon",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Bible in Pohnpeian language",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "polgdanska",
+      "translation": "Polish Biblia Gdanska (1881)",
+      "lang": "pl",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "PolGdanska",
+        "where": "catalog",
+        "label": "Polish Biblia Gdanska (1881)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "polugdanska",
+      "translation": "Updated Gdańsk Bible",
+      "lang": "pl",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": {
+        "id": "PolUGdanska",
+        "where": "catalog",
+        "label": "Updated Gdańsk Bible"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "potawatomi",
+      "translation": "Potawatomi (Matthew Acts) (Lykins 1844)",
+      "lang": "pot",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Potawatomi (Matthew Acts) (Lykins 1844)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "pyharaamattu1933",
+      "translation": "Pyha Raamattu (1933 1938)",
+      "lang": "fi",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "FinPR",
+          "label": "Finnish Pyhä Raamattu (1933/1938)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "FinSTLK2017",
+          "label": "Pyhä Raamattu (STLK 2017)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Pyha Raamattu (1933 1938)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "pyharaamattu1992",
+      "translation": "Pyha Raamattu (1992)",
+      "lang": "fi",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "FinPR",
+          "label": "Finnish Pyhä Raamattu (1933/1938)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "FinSTLK2017",
+          "label": "Pyhä Raamattu (STLK 2017)",
+          "language": "fi",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Pyha Raamattu (1992)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "riveduta",
+      "translation": "Riveduta Bible (1927)",
+      "lang": "it",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Riveduta Bible (1927)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "rv1858",
+      "translation": "Reina Valera NT (1858)",
+      "lang": "es",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "SpaRV",
+          "label": "La Santa Biblia Reina-Valera (1909)",
+          "language": "es",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "SpaRV1865",
+          "label": "La Santa Biblia Reina-Valera (1865) con arreglos ortográficos",
+          "language": "es",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Reina Valera NT (1858)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "SpaRV",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "sahidic",
+      "translation": "Sahidic NT",
+      "lang": "cop",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "CopSahBible2",
+          "label": "Sahidic Bible 2",
+          "language": "cop-sa",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Sahidic NT",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "schlachter",
+      "translation": "Schlachter (1951)",
+      "lang": "de",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "GerSch",
+          "label": "Schlachter Bibel (1951)",
+          "language": "de",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Schlachter (1951)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution",
+        "effectiveLicense": "Copyrighted; Free non-commercial distribution",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "shona",
+      "translation": "Shona Bible",
+      "lang": "sn",
+      "distribution_license": "GFDL",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Shona Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: GFDL",
+        "effectiveLicense": "GFDL",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "srkdekavski",
+      "translation": "Serbian Bible Daničić-Karadžić Ekavski",
+      "lang": "sr",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "SrKDEkavski",
+        "where": "catalog",
+        "label": "Serbian Bible Daničić-Karadžić Ekavski"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "srkdijekav",
+      "translation": "Serbian Bible Daničić-Karadžić Ijekavski",
+      "lang": "sr",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "SrKDIjekav",
+        "where": "catalog",
+        "label": "Serbian Bible Daničić-Karadžić Ijekavski"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "sse",
+      "translation": "Sagradas Escrituras (1569)",
+      "lang": "es",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "SpaRV1865",
+          "label": "La Santa Biblia Reina-Valera (1865) con arreglos ortográficos",
+          "language": "es",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "SpaRV",
+          "label": "La Santa Biblia Reina-Valera (1909)",
+          "language": "es",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Sagradas Escrituras (1569)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "SpaRV1865",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "statenvertaling",
+      "translation": "Dutch Staten Vertaling",
+      "lang": "nl",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "DutSVV",
+          "label": "Dutch Statenvertaling Bijbel",
+          "language": "nl",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Dutch Staten Vertaling",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "statenvertalinga",
+      "translation": "De ganse Heilige Schrift bevattende al de kanonieke boeken van het Oude en Nieuwe Testament, met de apocriefe (deuterocanonieke) boeken",
+      "lang": "nl",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "DutSVVA",
+          "label": "De ganse Heilige Schrift bevattende al de kanonieke boeken van het Oude en Nieuwe Testament, met de apocriefe (deuterocanonieke) boeken",
+          "language": "nl",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "De ganse Heilige Schrift bevattende al de kanonieke boeken van het Oude en Nieuwe Testament, met de apocriefe (deuterocanonieke) boeken",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "DutSVVA",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "swahili",
+      "translation": "Swahili",
+      "lang": "sw",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Swahili",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "swedish",
+      "translation": "Swedish (1917)",
+      "lang": "sv",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Swe1917",
+          "label": "Swedish Bible (1917)",
+          "language": "sv",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Swedish (1917)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "swekarlxii",
+      "translation": "Svenska Karl XII:s Bibel (1703)",
+      "lang": "sv",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "SweKarlXII",
+        "where": "catalog",
+        "label": "Svenska Karl XII:s Bibel (1703)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "swekarlxii1873",
+      "translation": "Svenska Karl XII:s Bibel (1873)",
+      "lang": "sv",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "SweKarlXII1873",
+        "where": "catalog",
+        "label": "Svenska Karl XII:s Bibel (1873)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "synodal",
+      "translation": "Synodal Translation (1876)",
+      "lang": "ru",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "FreSynodale1921",
+          "label": "Le Nouveau Testament Version Synodale 1921 et le livre des Psaumes",
+          "language": "fr",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "Synodal Translation (1876)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "RusSynodal",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "tagalog",
+      "translation": "Ang Dating Biblia (1905)",
+      "lang": "tl",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "TagAngBiblia",
+          "label": "Philippine Bible Society (1905)",
+          "language": "tl",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Ang Dating Biblia (1905)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "TagAngBiblia",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "tausug",
+      "translation": "Tausug Kitab Injil",
+      "lang": "tsg",
+      "distribution_license": "Creative Commons: by-nd 3.0",
+      "idHit": {
+        "id": "Tausug",
+        "where": "catalog",
+        "label": "Tausug Kitab Injil"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "textusreceptus",
+      "translation": "NT Textus Receptus (1550 1894) Parsed",
+      "lang": "grc",
+      "distribution_license": "Creative Commons: BY-NC-SA 4.0",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "TR",
+          "label": "Textus Receptus (1550/1894)",
+          "language": "grc",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "PorBLivreTR",
+          "label": "Bíblia Livre - Textus Receptus",
+          "language": "pt",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "NT Textus Receptus (1550 1894)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Creative Commons: BY-NC-SA 4.0",
+        "effectiveLicense": "Creative Commons: BY-NC-SA 4.0",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "thai",
+      "translation": "Thai from kjv",
+      "lang": "th",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "ThaiKJV",
+          "label": "Thai King James Version",
+          "language": "th",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Thai King James Version",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "tischendorf",
+      "translation": "NT Tischendorf 8th Ed",
+      "lang": "grc",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "NT Tischendorf 8th Ed",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 1,
+        "hasLemmaMarkup": true,
+        "hasOsisResidue": true,
+        "sampleHits": [
+          {
+            "kind": "strongs",
+            "ref": "Κατά Ιωάννην 8:53",
+            "excerpt": "καὶ ἐπορεύθη ἕκαστος εἰς τὸν οἶκον αὐτοῦ. Ἰησοῦς δὲ ἐπορεύθη εἰς τὸ ὄρος τῶν ἐλαιῶν. ὄρθρου δὲ πάλιν παρεγένετο εἰς τὸ ἱερόν, καὶ πᾶς ὁ λαὸς ἤρχετο πρὸς αὐτόν, "
+          },
+          {
+            "kind": "lemma",
+            "ref": "Κατά Ιωάννην 8:53",
+            "excerpt": "καὶ ἐπορεύθη ἕκαστος εἰς τὸν οἶκον αὐτοῦ. Ἰησοῦς δὲ ἐπορεύθη εἰς τὸ ὄρος τῶν ἐλαιῶν. ὄρθρου δὲ πάλιν παρεγένετο εἰς τὸ ἱερόν, καὶ πᾶς ὁ λαὸς ἤρχετο πρὸς αὐτόν, "
+          },
+          {
+            "kind": "osis",
+            "ref": "Κατά Ιωάννην 8:53",
+            "excerpt": "καὶ ἐπορεύθη ἕκαστος εἰς τὸν οἶκον αὐτοῦ. Ἰησοῦς δὲ ἐπορεύθη εἰς τὸ ὄρος τῶν ἐλαιῶν. ὄρθρου δὲ πάλιν παρεγένετο εἰς τὸ ἱερόν, καὶ πᾶς ὁ λαὸς ἤρχετο πρὸς αὐτόν, "
+          }
+        ]
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "tpikjpb",
+      "translation": "King Jems Pisin Baibel",
+      "lang": "tpi",
+      "distribution_license": "Creative Commons: BY-NC-ND 4.0",
+      "idHit": {
+        "id": "TpiKJPB",
+        "where": "catalog",
+        "label": "King Jems Pisin Baibel"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "turhadi",
+      "translation": "Turkish Easy-to-Read Translation (HADI)",
+      "lang": "tr",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Turkish Easy-to-Read Translation (HADI)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "turkish",
+      "translation": "Turkish",
+      "lang": "tr",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Kutsal Kitap (New Turkish Bible)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "tyndale",
+      "translation": "William Tyndale Bible (1525/1530)",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Tyndale",
+        "where": "catalog",
+        "label": "William Tyndale Bible (1525/1530)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "ukranian",
+      "translation": "NT (P Kulish 1871)",
+      "lang": "uk",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "NT (P Kulish 1871)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "ukrogienko",
+      "translation": "Українська Біблія. Переклад Івана Огієнка.",
+      "lang": "uk",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "UkrOgienko",
+        "where": "catalog",
+        "label": "Українська Біблія. Переклад Івана Огієнка."
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "uma",
+      "translation": "Uma NT",
+      "lang": "ppk",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Uma NT",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution",
+        "effectiveLicense": "Copyrighted; Free non-commercial distribution",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    },
+    {
+      "id": "valera",
+      "translation": "Reina Valera (1909)",
+      "lang": "es",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "SpaRV1865",
+          "label": "La Santa Biblia Reina-Valera (1865) con arreglos ortográficos",
+          "language": "es",
+          "where": "catalog",
+          "score": 0.9
+        },
+        {
+          "id": "SpaRV",
+          "label": "La Santa Biblia Reina-Valera (1909)",
+          "language": "es",
+          "where": "catalog",
+          "score": 0.9
+        },
+        {
+          "id": "SpaRVG",
+          "label": "Spanish Reina Valera Gómez (1995)",
+          "where": "blocklist",
+          "score": 0.85
+        }
+      ],
+      "label": "Reina Valera (1909)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "Reina-Valera 1909 text is public domain (module about text: 'El texto de la Reina-Valera 1909 es de dominio público'). Strong's tags are not present in the v2 JSON.",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": true
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "SpaRV",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "vietnamese",
+      "translation": "Vietnamese (1934)",
+      "lang": "vi",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Viet",
+          "label": "Kinh Thánh Tiếng Việt (1934)",
+          "language": "vi",
+          "where": "catalog",
+          "score": 1
+        }
+      ],
+      "label": "Vietnamese (1934)",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "Viet",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "vulgate",
+      "translation": "Vulgata Clementina",
+      "lang": "la",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "Vulgate",
+        "where": "catalog",
+        "label": "Latin Vulgate"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "wb",
+      "translation": "Webster's Bible",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "Webster",
+          "label": "Webster Bible",
+          "language": "en",
+          "where": "catalog",
+          "score": 1
+        },
+        {
+          "id": "RWebster",
+          "label": "Revised Webster Version (1833)",
+          "language": "en",
+          "where": "catalog",
+          "score": 0.9
+        }
+      ],
+      "label": "Webster's Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed",
+      "textMatch": {
+        "id": "Webster",
+        "action": "removed-near-duplicate"
+      }
+    },
+    {
+      "id": "web",
+      "translation": "World English Bible",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [
+        {
+          "id": "KLV",
+          "label": "Klingon Language Version of the World English Bible",
+          "language": "tlh",
+          "where": "catalog",
+          "score": 0.85
+        }
+      ],
+      "label": "World English Bible",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "westcotthort",
+      "translation": "NT Westcott Hort UBS4 variants Parsed",
+      "lang": "grc",
+      "distribution_license": "Creative Commons: BY-NC-SA 4.0",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "NT Westcott Hort UBS4 variants",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Creative Commons: BY-NC-SA 4.0",
+        "effectiveLicense": "Creative Commons: BY-NC-SA 4.0",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "westernarmenian",
+      "translation": "Western NT",
+      "lang": "hy",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Western NT",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "weymouth",
+      "translation": "Weymouth NT",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Weymouth NT",
+      "features": {
+        "scanned": false,
+        "hasStrongs": false,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "licensed",
+        "reason": "clear license: Public Domain",
+        "effectiveLicense": "Public Domain",
+        "needsResearch": false,
+        "fromOverride": false
+      },
+      "bucket": "licensed"
+    },
+    {
+      "id": "wycliffe",
+      "translation": "John Wycliffe Bible (c.1395)",
+      "lang": "enm",
+      "distribution_license": "Creative Commons: BY-SA 4.0",
+      "idHit": {
+        "id": "Wycliffe",
+        "where": "catalog",
+        "label": "John Wycliffe Bible (c.1395)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "ylt",
+      "translation": "Young's Literal Translation",
+      "lang": "en",
+      "distribution_license": "Public Domain",
+      "idHit": {
+        "id": "YLT",
+        "where": "catalog",
+        "label": "Young's Literal Translation (1898)"
+      },
+      "labelCandidates": []
+    },
+    {
+      "id": "zhuromsky",
+      "translation": "Victor Zhuromsky NT",
+      "lang": "ru",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "idHit": null,
+      "labelCandidates": [],
+      "label": "Victor Zhuromsky NT",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "licenseDecision": {
+        "bucket": "license-pending",
+        "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire",
+        "effectiveLicense": "Copyrighted; Permission to distribute granted to CrossWire",
+        "needsResearch": true,
+        "fromOverride": false
+      },
+      "bucket": "license-pending"
+    }
+  ],
+  "removedNearDuplicates": {
+    "basicenglish": "BBE",
+    "csielizabeth": "CSlElizabeth",
+    "douayrheims": "DRC",
+    "statenvertalinga": "DutSVVA",
+    "elberfelder": "GerElb1871",
+    "elberfelder1905": "GerElb1905",
+    "canisius": "NlCanisius1939",
+    "wb": "Webster",
+    "modernhebrew": "HebModern",
+    "gothic": "Wulfila",
+    "bibelselskap": "Norsk",
+    "bkr": "CzeBKR",
+    "codex": "WLC",
+    "danish1871": "DaOT1871NT1907",
+    "judson": "BurJudson",
+    "karoli": "HunKar",
+    "livre": "PorBLivre",
+    "livretr": "PorBLivreTR",
+    "martin": "FreBDM1744",
+    "moderngreek": "GreVamvas",
+    "rv1858": "SpaRV",
+    "sse": "SpaRV1865",
+    "synodal": "RusSynodal",
+    "tagalog": "TagAngBiblia",
+    "valera": "SpaRV",
+    "vietnamese": "Viet",
+    "cut": "ChiUn",
+    "korean": "KorRV"
+  }
+}

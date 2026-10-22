@@ -1,0 +1,15 @@
+{
+  "name": "marginalia-translations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aggregated Bible translation payloads for Marginalia, organized by license status and source.",
+  "type": "module",
+  "scripts": {
+    "import:getbible": "node src/GitBible/import.mjs",
+    "rebuild:catalogs": "node src/GitBible/import.mjs --rebuild-catalogs-only",
+    "addresses:raw": "node src/GitBible/import.mjs --rewrite-raw-addresses"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

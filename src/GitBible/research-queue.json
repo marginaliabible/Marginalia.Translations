@@ -1,0 +1,410 @@
+{
+  "generatedOn": "2026-10-22T21:24:57.119Z",
+  "items": [
+    {
+      "id": "aov",
+      "translation": "Ou Vertaling",
+      "description": "1933/1953 Afrikaans Bybel",
+      "lang": "af",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "1933/1953 Afrikaans Bybel,\\par Copyright 1933, 1953, Bybelgenootskap van Suid Afrika\\par This copyright Bible has kindly been made available by the Bible Society of South Africa, strictly for non-commercial use with The SWORD Project.  Please consider making a contribution to them to help fund their continuing efforts in Bible translation, such as their current Southern Ndebele translation project.  To contribute towards the distribution of affordable Bibles in South Africa, visit: http://www.biblesociety.co.za/contributions.htm.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Ou Vertaling",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "breton",
+      "translation": "Gospels",
+      "description": "Breton New Testament (Koad 21)",
+      "lang": "br",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Breton New Testament.\\par\\par TESTAMANT NEVEZ HON AOTROÙ HAG HOR SALVER JEZUZ-KRIST lakaet e brezhoneg da gentañ en naontekvet kantved gant Gwilh Ar C'hoad, hag embannet gant Unvaniezh Dreinderian ar Bibl evit ar Vretoned e 1893, adwelet, lakaet e brezhoneg a-vremañ gant Lukaz Bernikod, hag embannet gant Unvaniezh ar Bibl en Anjev e 2004, adweladenn gwellaet e 2011, anvet TROIDIGEZH KOAD 21.\\par\\par NOUVEAU TESTAMENT DE NOTRE SEIGNEUR ET SAUVEUR JÉSUS-CHRIST EN LANGUE BRETONNE traduit d'abord au 19ème siècle par Guillaume Le Coat et édité par la Société Biblique Trinitaire pour la Bretagne en 1893 révisé, mis en langue bretonne moderne par Luc Bernicot, et édité par la Société Biblique d'Anjou en 2004, révision améliorée en 2011, nommé VERSION KOAD 21.\\par\\par NEW TESTAMENT OF OUR LORD AND SAVIOUR JESUS CHRIST IN BRETON LANGUAGE first translated during the 19th century by Guillaume Le Coat and published by the Brittany Trinitarian Bible Society in 1893 revised, transposed into modern Breton language by Luc Bernicot, and published by the Anjou Bible Society in 2004, revision improved 2011, called KOAD 21 VERSION.\\par\\par Text copyright © 2004, 2007, 2011 Anjou Bible Society.\\par http://sites.google.com/site/bibleenanjou/",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Breton New Testament (Koad 21)",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "burcbcm",
+      "translation": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "description": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "lang": "my",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "ဤဘာသာပြန်ကျမ်းကိုကက်သလစ်ဆရာတော်များရုံးချုပ်ရှိ  သမမ္မာ ကျမ်းစာတမန်တော်လုပ်ငန်းကော်မစ်ရှင်မှပံ့ပိုးပေးပါသည်။",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "cep",
+      "translation": "Czech CEP",
+      "description": "Czech Ekumenicky Cesky preklad",
+      "lang": "cs",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Czech Ekumenicky Cesky preklad: Bible Pismo svate Stareho i Noveho Zakona podle ekumenickeho vydani z r. 2001 (c) Ekumenicka\\par rada cirkvi v CR.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Czech CEP",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "cns",
+      "translation": "NCV Simplified",
+      "description": "新译本",
+      "lang": "zh-Hans",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "新译本 Chinese New Version (simplified) copyright © 1976, 1992, 1999, 2001, 2005, 2010 The Worldwide Bible Society Limited Language: 中文 (Chinese) Dialect: Mandarin, simplified script Translation by: The Worldwide Bible Society Ltd. 2014-02-07",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "NCV Simplified",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "cnt",
+      "translation": "NCV Traditional",
+      "description": "新譯本",
+      "lang": "zh-Hant",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "新譯本 Chinese New Version (traditional) copyright © 1976, 1992, 1999, 2001, 2005, 2010 The Worldwide Bible Society Limited Language: 中國語文 (Chinese) Dialect: Mandarin, traditional script Translation by: The Worldwide Bible Society 2020-08-07 \\\nLanguage: 繁体中文 (Chinese, Traditional)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "NCV Traditional",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "cornilescu",
+      "translation": "Cornilescu",
+      "description": "Cornilescu Bible in Romanian language",
+      "lang": "ro",
+      "distribution_license": "Copyrighted. Distribution permitted to CrossWire Bible Society",
+      "distribution_about": "Dumitru Cornilescu (4 April 1891 - 1975), a Romanian orthodox archdeacon, later a Protestant minister created this translation in 1921. It is popular particularly among protestants. Copyright of the Cornilescu Bible © 1924 belongs to British and Foreign Bible Society. Copyright © 2010, 2014 of the revised edition in Romanian language belongs to the Interconfessional Bible Society of Romania, with the approval of the British and Foreign Bible Society. Used by permission. To find out more about the ‘Cornilescu text’ translation visit www.biblesociety.org.uk/shop and the work of Bible Society visit “www.biblesociety.org.uk\"",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Cornilescu",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted. Distribution permitted to CrossWire Bible Society"
+    },
+    {
+      "id": "dari",
+      "translation": "Dari Translation",
+      "description": "Dari Translation",
+      "lang": "prs",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Farsi (Dari) Translation for Afghanistan. This module may be distributed for God's glory without any alteration to format or content.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Dari Translation",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "estonian",
+      "translation": "Estonian",
+      "description": "Estonian Bible",
+      "lang": "et",
+      "distribution_license": "",
+      "distribution_about": "Estonian Bible\\par from http://etekstid.home.dk3.com/\\par Copyright status unknown.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Estonian Bible",
+      "bucket": "license-pending",
+      "reason": "blank distribution_license"
+    },
+    {
+      "id": "koreankjv",
+      "translation": "Hangul King James Version",
+      "description": "Hangul King James Version",
+      "lang": "ko",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "distribution_about": "This is copyrighted material by the publishing company \"In Christ Jesus\" in Korea. The website and e-mail contact for the company are www.KeepBible.com and webmaster@KeepBible.com.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Hangul King James Version",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution"
+    },
+    {
+      "id": "lithuanian",
+      "translation": "Lithuanian",
+      "description": "Lithuanian Bible",
+      "lang": "lt",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Lithuanian Bible\\par This translation is copyrighted by the Church \"Tikejimo Zodis\"\\par All Rights Reserved.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Lithuanian Bible",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "lxx",
+      "translation": "OT LXX Accented",
+      "description": "Septuagint, Morphologically Tagged Rahlfs'",
+      "lang": "grc",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "distribution_about": "\\parThis module has been build from the following source from the Center for Computer Analysis of Texts (CCAT) at the University of Pennsylvania : \\parhttp://ccat.sas.upenn.edu/gopher/text/religion/biblical/lxxmorph/\\par\\parThe versification differs slightly from what is defined in canon_lxx.h in the Sword sources. \\parSome of the noticeable differences are:\\par\\par- Prayer of Manasseh is found in Odes 12.\\par- Prayer of Azariah is found at Daniel 3:24.\\par- No I Enoch\\par- The book and Ezra and of Nehemiah are part of a second book of Esdras. They are available as Ezra and Nehemiah in this module.\\par- The book of Proverbs chapter 32 to 36 are available in this module as chapters 25 to 29.\\par- Some books have less chapter than expected: Esther, Malachi",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": true,
+        "sampleHits": [
+          {
+            "kind": "osis",
+            "ref": "1 Kings 12:24",
+            "excerpt": "τάδε λέγει κύριος οὐκ ἀναβήσεσθε οὐδὲ πολεμήσετε μετὰ τῶν ἀδελφῶν ὑμῶν υἱῶν Ισραηλ ἀναστρεφέτω ἕκαστος εἰς τὸν οἶκον ἑαυτοῦ ὅτι παρ’ ἐμοῦ γέγονεν τὸ ῥῆμα τοῦτο "
+          }
+        ]
+      },
+      "label": "OT LXX Accented",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution"
+    },
+    {
+      "id": "monkjv",
+      "translation": "Mongolian King James Version",
+      "description": "Mongolian King James Version",
+      "lang": "mn",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Mongolian King James Version\\par The New Testament\\par Copyright © 2011-2015 Mongolian Team\\par Post Box 1167, Central Post Office , UlaanBaatar 15160, Mongolia\\par Tel: 9919-8221\\par http://www.mongolianteam.org/\\par\\par Permission granted to the CrossWire Bible Society to use and distribute the Mongolian KJV as a SWORD module.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Mongolian King James Version",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "pohnpeian",
+      "translation": "Bible in Pohnpeian language",
+      "description": "Bible in Pohnpeian language",
+      "lang": "pon",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Bible in Pohnpeian language. Copyright 2006 United Bible Societies. We are grateful to UBS via its Australian office to permit us to distribute this Bible text. May it be a blessing to Pohnpeians in Pohnpei and around the world. Dakuma Lucios (dakluc@gmail.com) and Peter von Kaehne (refdoc@crosswire.org)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Bible in Pohnpeian language",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "pyharaamattu1992",
+      "translation": "Pyha Raamattu (1992)",
+      "description": "Finnish Pyhä Raamattu (1992)",
+      "lang": "fi",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Suomen evankelis-luterilaisen kirkon kirkolliskokouksen vuonna 1992 käyttöön ottama suomennos.\\par\\par Tämä raamatunkäännös on Kirkon keskusrahaston omistama.  Teksti on tarkoitettu tutkimus-, opetus-, ja opiskelukäyttöön.  Tekstin saa hakea itselle, mutta kopioiminen ja edelleen levittäminen on ehdottomasti kielletty.  Muuta kuin henkilökohtaista tutkimuskäyttöä varten tarvitaan erillinen lupa kirkon keskusrahastolta.\\par\\par Finnish Bible authorized by Evangelical Lutheran Church of Finland in 1992.\\par\\par This translation of The Holy Bible is copyrighted by Kirkon keskusrahasto.  The text is intended to research and studying purposes.  The text may be retrieved to your personal workstation but copying and re-distributing is strictly forbidden.  For other usages than personal research, teaching and studying a separate license by Kirkon keskusrahasto is required.\\par Kirkon keskusrahasto\\par Satamakatu 11 A\\par 00160 HELSINKI\\par FINLAND\\par\\par tel. +358-0-18021\\par\\par SWORD version by Tero Favorin (tero at favorin dot com)",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Pyha Raamattu (1992)",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "schlachter",
+      "translation": "Schlachter (1951)",
+      "description": "Schlachter Bibel (1951)",
+      "lang": "de",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "distribution_about": "SCHLACHTER BIBEL 1951\\par\\par Die Heilige Schrift des Alten und Neuen Testaments nach dem Urtext üersetzt von F.E. SCHLACHTER Neue Uberarbeitung 1951\\par Genfer Bibelgesellschaft\\par\\par Copyright (c) 1951 Genfer Bibelgeschellschaft.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Schlachter (1951)",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution"
+    },
+    {
+      "id": "thai",
+      "translation": "Thai from kjv",
+      "description": "Thai King James Version",
+      "lang": "th",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Thai translation of the King James Version\\par from https://thaipope.org/webbible/ \\par Permission granted by Philip Pope to the CrossWire Bible Society to use and distribute the Thai KJV as a SWORD module.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Thai King James Version",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "turhadi",
+      "translation": "Turkish Easy-to-Read Translation (HADI)",
+      "description": "Turkish Easy-to-Read Translation (HADI)",
+      "lang": "tr",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Yeni Yaşam Yayınları, Serasker Caddesi, Sakız Sokak, Aytaç 2 Han, No:36/1.Kat. Kadıköy/İstanbul - Türkiye\\parTel:+216 414 16 15, Fax:+216 348 05 26\\par\\parHADİ - Halk Dilinde İncil (Turkish Easy-to-Read Translation). Copyright of this text is owned by BLI and WBTC. Exclusive rights for distribution in Turkey belong to Yeni Yaşam Yayınları.\\parUpto 400 verses of this bible text may be used in any format without requesting permission, however these 400 verses may not comprise the whole work.\\parhttp://halkdilinde.com",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Turkish Easy-to-Read Translation (HADI)",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "turkish",
+      "translation": "Turkish",
+      "description": "Kutsal Kitap (New Turkish Bible)",
+      "lang": "tr",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "KUTSAL KİTAP. ESKİ ve YENİ ANTLAŞMA. (Tevrat, Zebur, İncil). © Kitab-ı Mukaddes Şti. ve Yeni Yaşam Yayınları Tic. Ltd. Şti. Nisan 2009. © The Bible Society in Turkey and New Life Publications Ltd. İstanbul Aprıl 2009. \\par Bütün hakları saklıdır. Telif hakkı sahiplerinin yazılı izni olmadan bu yayının herhangi bir biçimde basılıp çoğaltılması (fotokopi yoluyla çoğaltılması, bilgisayar ortamında kullanılması, kaset veya CD'ye kaydedilmesi dahil) yasaktır. Kitabın metnini yukarıda anılan herhangi bir biçimde kullanmak isteyenler, telif hakkı sahiplerinin yazılı izni için yayıncıya başvurmalıdır. Kaynağını açık şekilde belirtmek koşuluyla 100 (yüz) ayeti geçmeyen, Eski ya da Yeni Antlaşma kitaplarından herhangi birinin tamamını içermeyen alıntılar için, telif hakkı sahiplerinden yazılı izin alma zorunluluğu yoktur. Bu kitabın tüm yayın hakları Kitabı Mukaddes Şirketi ile Yeni Yaşam Yayınları'na aittir.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Kutsal Kitap (New Turkish Bible)",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    },
+    {
+      "id": "uma",
+      "translation": "Uma NT",
+      "description": "Uma New Testament",
+      "lang": "ppk",
+      "distribution_license": "Copyrighted; Free non-commercial distribution",
+      "distribution_about": "The New Testament in Uma\\par Central Sulawesi, Indonesia\\par Copyright (c) 1996\\par Wycliffe Bible Translators\\par Released for non-profit scholarly and personal use.\\par Not to be sold for profit.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Uma NT",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Free non-commercial distribution"
+    },
+    {
+      "id": "zhuromsky",
+      "translation": "Victor Zhuromsky NT",
+      "description": "Russian New Testament with Strong's Numbers under edition of Victor R. Zhuromsky.",
+      "lang": "ru",
+      "distribution_license": "Copyrighted; Permission to distribute granted to CrossWire",
+      "distribution_about": "Originally titled as New Testament with Indexing of Each Greek Word According to Strong's Numbers under edition of Victor R. Zhuromsky. This edition contains 143,457 Strong's numbers and is most complete Strong's New Testament edition ever published in hard and electronic copy.  This edition is based on Russian Synodal Translation of 1876 year, and is provided by Victor R. Zhuromsky strictly for use in the SWORD Project.",
+      "features": {
+        "scanned": true,
+        "hasStrongs": false,
+        "strongHits": 0,
+        "hasLemmaMarkup": false,
+        "hasOsisResidue": false,
+        "sampleHits": []
+      },
+      "label": "Victor Zhuromsky NT",
+      "bucket": "license-pending",
+      "reason": "ambiguous/restricted: Copyrighted; Permission to distribute granted to CrossWire"
+    }
+  ]
+}
