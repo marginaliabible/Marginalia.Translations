@@ -1,5 +1,5 @@
 {
-  "modifiedOn": "2026-10-22T21:32:25.096Z",
+  "modifiedOn": "2026-12-10T13:30:00.000Z",
   "translations": [
     {
       "id": "pohnpeian",
@@ -48,6 +48,12 @@
       "label": "Kutsal Kitap (New Turkish Bible)",
       "language": "tr",
       "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/turkish.json"
+    },
+    {
+      "id": "lit",
+      "label": "Literal Translation According to Usage",
+      "language": "en",
+      "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/TWI/literals.json"
     },
     {
       "id": "lithuanian",
