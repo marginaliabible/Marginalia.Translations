@@ -50,7 +50,7 @@
       "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/GitBible/turkish.json"
     },
     {
-      "id": "lit",
+      "id": "LIT",
       "label": "Literal Translation According to Usage",
       "language": "en",
       "address": "https://raw.githubusercontent.com/grinn/Marginalia.Translations/main/license-pending/TWI/literals.json"
